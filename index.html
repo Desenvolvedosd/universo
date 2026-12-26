@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120d1d" />
+  <meta name="description" content="Um universo inteiro preparado especialmente para Eloysa. Criado por Lucas Matheus." />
+  <title>Um Universo Chamado Eloysa ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <canvas id="universe" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio">E<span>✦</span></a>
+    <nav>
+      <a href="#carta">Carta</a><a href="#galeria">Galeria</a><a href="#brincadeiras">Joguinhos</a><a href="#surpresa">Surpresa</a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" aria-label="Ativar efeitos sonoros">♫ <span>Seu universo</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="eyebrow"><i></i> UM LUGAR QUE TEM O SEU NOME <i></i></div>
+      <h1>Existe um universo<br>inteiro chamado <em>Eloysa.</em></h1>
+      <p class="hero-copy">E, de algum jeito, Lucas encontrou nele o lugar onde gostaria de ficar.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#carta">Entre no seu universo <span>↗</span></a>
+        <button class="button ghost" id="openSurprise">Tem uma surpresa ✨</button>
+      </div>
+      <div class="scroll-note">DESLIZE DEVAGAR <span>↓</span></div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-heart">♡</div>
+    </section>
+
+    <section class="music-panel glass reveal">
+      <div class="music-art">♫</div>
+      <div class="music-info"><small>UMA MÚSICA, UM SENTIMENTO</small><strong>Portugal</strong><span>Kawe e Ananda · Spotify</span></div>
+      <div class="music-embed">
+        <!-- Configure o link de incorporação no arquivo app.js. O Spotify exige interação do visitante para iniciar a reprodução. -->
+        <iframe id="spotifyFrame" title="Ouvir Portugal, de Kawe e Ananda no Spotify" src="about:blank" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="carta">
+      <div class="section-kicker">01 — ABRA QUANDO QUISER</div>
+      <h2>Uma carta que<br><em>começa com você.</em></h2>
+      <article class="letter glass reveal">
+        <div class="letter-top"><span>PARA ELOYSA</span><span>♡</span></div>
+        <p class="letter-text">Eu poderia tentar encontrar as palavras mais bonitas do mundo, mas talvez nenhuma delas consiga explicar o quanto é especial ter você na minha vida.</p>
+        <p>Esse cantinho foi criado para guardar carinho, sorrisos e pequenas surpresas. Não precisa existir uma data especial para lembrar alguém do quanto essa pessoa importa.</p>
+        <p>Que você nunca esqueça o quanto merece ser feliz, receber cuidado e viver coisas lindas.</p>
+        <p class="signature">Com carinho, <span>Lucas Matheus.</span></p>
+        <div class="letter-seal">L <span>♡</span> E</div>
+      </article>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="section-kicker">02 — UM CANTINHO SEU</div>
+      <h2>Um pouco da sua<br><em>luz pelo mundo.</em></h2>
+      <p class="section-intro">Não temos fotos juntos para colocar aqui — então este espaço guarda algumas imagens suas que Lucas quis incluir com carinho.</p>
+      <div class="photo-gallery">
+        <figure class="photo-card reveal"><img src="./assets/eloysa-carro.jpg" alt="Foto de Eloysa dentro de um carro"><figcaption>Seu jeito, sua luz. ♡</figcaption></figure>
+        <figure class="photo-card reveal"><img src="./assets/eloysa-natureza.jpg" alt="Foto de Eloysa ao ar livre, cercada pela natureza"><figcaption>Que sua vida tenha sempre dias assim: bonitos e leves.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section moments-section" id="momentos">
+      <div class="section-kicker">02 — COISAS QUE MERECEM FICAR</div>
+      <h2>Pequenos detalhes,<br><em>grandes sentimentos.</em></h2>
+      <p class="section-intro">Um espaço para guardar lembranças e escrever novas páginas. Edite os cartões para colocar momentos reais de vocês.</p>
+      <div class="memory-grid">
+        <article class="memory-card reveal"><span class="memory-number">01</span><div class="memory-icon">✧</div><h3>O começo</h3><p>Tem encontros que parecem simples, mas acabam se tornando parte importante da nossa história.</p></article>
+        <article class="memory-card reveal"><span class="memory-number">02</span><div class="memory-icon">☾</div><h3>Seu jeito</h3><p>Os detalhes que fazem você ser você. Aquilo que merece ser lembrado até nos dias comuns.</p></article>
+        <article class="memory-card reveal"><span class="memory-number">03</span><div class="memory-icon">♡</div><h3>O que ainda vem</h3><p>Que a vida reserve momentos leves, planos bonitos e muitos motivos para sorrir.</p></article>
+      </div>
+    </section>
+
+    <section class="section envelope-section" id="carta-especial">
+      <div class="section-kicker">03 — UMA CARTA SÓ SUA</div>
+      <h2>Tem carinho<br><em>em cada palavra.</em></h2>
+      <button class="envelope" id="openEnvelope" aria-label="Abrir a carta">
+        <span class="envelope-flap"></span><span class="envelope-heart">♡</span><span class="envelope-label">Para Eloysa</span>
+      </button>
+      <p class="envelope-hint">Toque no envelope para abrir sua carta.</p>
+      <div class="envelope-letter" id="envelopeLetter" hidden>
+        <p>Se eu pudesse te desejar uma coisa, seria que você nunca duvidasse do quanto merece ser feliz. Que seus dias tenham paz, que seus sonhos encontrem caminhos e que você nunca perca esse brilho que faz você ser única.</p>
+        <span>Com carinho, Lucas Matheus. ♡</span>
+      </div>
+    </section>
+
+    <section class="section calendar-section" id="calendario">
+      <div class="section-kicker">04 — DIAS PARA CELEBRAR</div>
+      <h2>O calendário<br><em>de coisas bonitas.</em></h2>
+      <p class="section-intro">Um espaço para lembrar datas importantes. Personalize os exemplos com datas reais de vocês.</p>
+      <div class="calendar-grid">
+        <div class="calendar-item"><span>♡</span><div><strong>Um dia especial</strong><small>Adicione aqui uma data importante</small></div></div>
+        <div class="calendar-item"><span>✧</span><div><strong>Uma conquista dela</strong><small>Uma ocasião para celebrar Eloysa</small></div></div>
+        <div class="calendar-item"><span>☾</span><div><strong>Um novo capítulo</strong><small>Mais uma lembrança para construir</small></div></div>
+      </div>
+    </section>
+
+    <section class="section ai-section" id="mensagem">
+      <div class="section-kicker">03 — UM CARINHO COM AJUDA DA IA</div>
+      <h2>Uma mensagem<br><em>feita para o momento.</em></h2>
+      <p class="section-intro">Escolha o clima e deixe a inteligência artificial criar uma mensagem carinhosa. Você também pode escrever um detalhe para ela incluir.</p>
+      <div class="ai-box glass reveal">
+        <label for="mood">Como deve ser a mensagem?</label>
+        <select id="mood"><option>Romântica e delicada</option><option>Bom dia cheio de carinho</option><option>Boa noite acolhedora</option><option>Engraçada e fofa</option><option>Uma declaração emocionante</option><option>Para quando ela estiver triste</option></select>
+        <label for="detail">Um detalhe para incluir (opcional)</label>
+        <input id="detail" maxlength="240" placeholder="Ex.: quero lembrar ela de que é incrível..." />
+        <button class="button primary full" id="generate">Criar mensagem ✨</button>
+        <div class="ai-output" id="aiOutput" aria-live="polite">Sua mensagem especial vai aparecer aqui.</div>
+        <button class="copy-button" id="copyMessage" hidden>Copiar mensagem</button>
+        <p class="privacy-note">Não informe dados pessoais ou segredos. A mensagem é gerada quando você clicar no botão.</p>
+      </div>
+    </section>
+
+    <section class="section assistant-section" id="eloy">
+      <div class="section-kicker">05 — CONHEÇA A ELOY</div>
+      <h2>Uma companhia<br><em>para espalhar carinho.</em></h2>
+      <p class="section-intro">Eloy é uma assistente virtual deste presente. Ela pode criar uma mensagem gentil, uma frase para animar o dia ou uma pequena carta.</p>
+      <div class="assistant-box glass">
+        <div class="assistant-avatar">E<span>✦</span></div>
+        <div><strong>Oi, Eloysa! Eu sou a Eloy.</strong><p>Quer uma frase bonita para hoje? Posso preparar uma com carinho.</p></div>
+        <button class="button primary" id="eloyMessage">Eloy, me surpreenda ✨</button>
+        <p class="assistant-result" id="eloyResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section games-section" id="brincadeiras">
+      <div class="section-kicker">04 — UM POUCO DE DIVERSÃO</div>
+      <h2>Vamos brincar<br><em>de gostar?</em></h2>
+      <div class="game-grid">
+        <article class="game-card glass reveal"><div class="game-icon">💌</div><h3>Quiz do carinho</h3><p>Uma sequência de perguntinhas leves para descobrir qual surpresa combina com o momento.</p><button class="text-button" id="startQuiz">Começar quiz →</button></article>
+        <article class="game-card glass reveal"><div class="game-icon">🌷</div><h3>Jardim de desejos</h3><p>Plante uma flor virtual e escreva um desejo bonito para o futuro.</p><button class="text-button" id="plantFlower">Plantar uma flor →</button><div id="garden" class="garden"></div></article>
+        <article class="game-card glass reveal"><div class="game-icon">✨</div><h3>Bilhete aleatório</h3><p>Abra um bilhetinho com uma frase positiva sempre que precisar.</p><button class="text-button" id="randomNote">Abrir bilhete →</button><p class="note-result" id="noteResult"></p></article>
+      </div>
+    </section>
+
+    <section class="section secret-section">
+      <div class="section-kicker">06 — UM SEGREDINHO</div>
+      <h2>Existe algo escondido<br><em>neste universo...</em></h2>
+      <button class="secret-button" id="secretButton">Não aperte se não quiser sorrir ♡</button>
+      <p class="secret-result" id="secretResult" hidden>Entre tantas pessoas no mundo, existe uma Eloysa que merece receber carinho até nos dias mais comuns. E este cantinho é uma pequena forma de dizer isso. — Lucas</p>
+    </section>
+
+    <section class="section surprise-section" id="surpresa">
+      <div class="section-kicker">05 — SÓ MAIS UMA COISINHA</div>
+      <div class="surprise-orb">♡</div>
+      <h2>Se você chegou<br>até aqui...</h2>
+      <p>É porque merece uma última lembrança:</p>
+      <button class="button primary" id="finalSurprise">Abrir minha surpresa</button>
+      <div class="final-message" id="finalMessage" hidden>Que nunca faltem motivos para sorrir, sonhos para realizar e carinho para acompanhar seus dias. Você é especial. <span>— Lucas ♡</span></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-mark">E<span>✦</span></div><p>Feito com carinho, por <strong>Lucas Matheus</strong>.</p><small>Um universo pequeno na tela, mas cheio de significado. ♡</small></footer>
+
+  <dialog id="quizDialog" class="modal glass">
+    <button class="modal-close" id="closeQuiz" aria-label="Fechar">×</button>
+    <div class="section-kicker">QUIZ DO CARINHO</div>
+    <h2 id="quizQuestion">Qual é o melhor plano?</h2>
+    <div id="quizAnswers" class="quiz-answers"></div>
+    <p id="quizFeedback" class="quiz-feedback"></p>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
